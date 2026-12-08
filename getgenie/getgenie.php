@@ -5,7 +5,7 @@
  * Description:  GetGenie AI is the most intuitive A.I Content Wordpress Plugin that can help you save time and write smarter.
  * Plugin URI: https://getgenie.ai/
  * Author: getgenieai
- * Version: 4.6.0
+ * Version: 4.6.1
  * Author URI: https://getgenie.ai/
  *
  * Text Domain: getgenie
@@ -20,7 +20,7 @@
 
 defined('ABSPATH') || exit;
 
-define('GETGENIE_VERSION', '4.6.0');
+define('GETGENIE_VERSION', '4.6.1');
 define('GETGENIE_TEXTDOMAIN', 'getgenie');
 define('GETGENIE_BASENAME', plugin_basename(__FILE__));
 define('GETGENIE_URL', trailingslashit(plugin_dir_url(__FILE__)));
@@ -274,11 +274,14 @@ function genie_header_script_data()
         'subscriptionUpgradeUrlApi' => get_rest_url(null, 'getgenie/v1/subscription_upgrade_urls/'),
     ];
 
+    // Hex-escape <, >, &, ' and " so stored data can't break out of the inline script.
+    $json_flags = JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_QUOT | JSON_HEX_APOS;
+
     ?>
     <script>
         window.getGenie = window.getGenie ?? {};
-        window.getGenie.config = <?php echo json_encode($config); ?>;
-        window.getGenie.blogWizardData = <?php echo json_encode($blog_wizard_data); ?>;
+        window.getGenie.config = <?php echo wp_json_encode($config, $json_flags); ?>;
+        window.getGenie.blogWizardData = <?php echo wp_json_encode($blog_wizard_data, $json_flags); ?>;
         window.getGenie.Components = window.getGenie.Components ?? {};
     </script>
     <?php

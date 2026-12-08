@@ -2,7 +2,7 @@
 Contributors: Roxnor, Ataurr
 Tags: ai SEO, ai Content, Content Writer, keyword research, SEO plugin
 Tested up to: 7.1
-Stable tag: 4.6.0
+Stable tag: 4.6.1
 Requires PHP: 7.4
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -280,6 +280,11 @@ The best part is you can [claim 2500 words free credits](https://getgenie.ai/doc
 ✨ [GutenKit](https://wordpress.org/plugins/gutenkit-blocks-addon//)
 
 == Changelog ==
+Version 4.6.1 – 08/12/2026
+Improved: Security hardening for the Blog Wizard — stricter permission checks when saving Blog Wizard data.
+Improved: Content from competitor pages and search results is now sanitized before it is displayed in the Blog Wizard.
+Improved: Plugin settings data is now encoded more safely when it is output to the page.
+
 Version 4.6.0 – 22/11/2026
 Added: AI Citability Score — check how likely your content is to be cited by AI platforms, with a score out of 100 and detailed ratings.
 Added: AI Citability page to analyze pasted content or a published page URL.
