@@ -2,7 +2,7 @@
 Contributors: Roxnor, Ataurr
 Tags: ai SEO, ai Content, Content Writer, keyword research, SEO plugin
 Tested up to: 7.1
-Stable tag: 4.6.1
+Stable tag: 4.6.2
 Requires PHP: 7.4
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -280,6 +280,9 @@ The best part is you can [claim 2500 words free credits](https://getgenie.ai/doc
 ✨ [GutenKit](https://wordpress.org/plugins/gutenkit-blocks-addon//)
 
 == Changelog ==
+Version 4.6.2 – 17/12/2026
+Fixed: Product name now shows as "GetGenie" (instead of "Get Genie") in the admin menu and page titles.
+
 Version 4.6.1 – 08/12/2026
 Improved: Security hardening for the Blog Wizard — stricter permission checks when saving Blog Wizard data.
 Improved: Content from competitor pages and search results is now sanitized before it is displayed in the Blog Wizard.

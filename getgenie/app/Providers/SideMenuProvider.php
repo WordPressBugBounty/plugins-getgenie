@@ -50,7 +50,7 @@ class SideMenuProvider
         add_action('admin_menu', function () {
             add_submenu_page(
                 GETGENIE_TEXTDOMAIN,
-                esc_html__("Get Genie | Getting Started", 'getgenie'),
+                esc_html__("GetGenie | Getting Started", 'getgenie'),
                 esc_html__("Getting Started", 'getgenie'),
                 'publish_posts',
                 $this->menu_slug.'#getting-started'
@@ -60,7 +60,7 @@ class SideMenuProvider
             if($this->role_manager->is_allow_ai_writing()){
                 add_submenu_page(
                     GETGENIE_TEXTDOMAIN,
-                    esc_html__("AI Citability Score | Get Genie", 'getgenie'),
+                    esc_html__("AI Citability Score | GetGenie", 'getgenie'),
                     esc_html__("AI Citability Score", 'getgenie').'<span class="ai-writing-badge">' . esc_html__('New', 'getgenie') . '</span>',
                     'publish_posts',
                     $this->menu_slug.'#ai-citability'
@@ -71,7 +71,7 @@ class SideMenuProvider
             if($this->role_manager->is_allow_keyword_research()){
                 add_submenu_page(
                     GETGENIE_TEXTDOMAIN,
-                    esc_html__("Keyword Research | Get Genie", 'getgenie'),
+                    esc_html__("Keyword Research | GetGenie", 'getgenie'),
                     esc_html__("Keyword Research", 'getgenie'),
                     'publish_posts',
                     $this->menu_slug.'#keyword-research'
@@ -80,7 +80,7 @@ class SideMenuProvider
 
             add_submenu_page(
                 GETGENIE_TEXTDOMAIN,
-                esc_html__("Get Genie | AI Writing", 'getgenie'),
+                esc_html__("GetGenie | AI Writing", 'getgenie'),
                 esc_html__("AI Writing", 'getgenie'),
                 'publish_posts',
                 $this->menu_slug.'#write-for-me'
@@ -96,15 +96,15 @@ class SideMenuProvider
 
             add_submenu_page(
                 GETGENIE_TEXTDOMAIN,
-                esc_html__("Role Management | Get Genie", 'getgenie'),
+                esc_html__("Role Management | GetGenie", 'getgenie'),
                 esc_html__("Role Management", 'getgenie'),
                 'manage_options',
                 $this->menu_slug.'#role-manager'
             );
 
             add_menu_page(
-                esc_html__("Get Genie", 'getgenie'),
-                esc_html__("Get Genie", 'getgenie'),
+                esc_html__("GetGenie", 'getgenie'),
+                esc_html__("GetGenie", 'getgenie'),
                 'publish_posts',
                 GETGENIE_TEXTDOMAIN,
                 [$this, 'writeForMePageData'],
@@ -114,7 +114,7 @@ class SideMenuProvider
 
             // add_submenu_page(
             //     GETGENIE_TEXTDOMAIN,
-            //     esc_html__("History | Get Genie", 'getgenie'),
+            //     esc_html__("History | GetGenie", 'getgenie'),
             //     esc_html__("History", 'getgenie'),
             //     'publish_posts',
             //     $this->menu_slug.'#history'
@@ -122,7 +122,7 @@ class SideMenuProvider
 
             // add_submenu_page(
             //     GETGENIE_TEXTDOMAIN,
-            //     esc_html__("Settings | Get Genie", 'getgenie'),
+            //     esc_html__("Settings | GetGenie", 'getgenie'),
             //     esc_html__("Settings", 'getgenie'),
             //     'publish_posts',
             //     $this->menu_slug.'#settings', 
@@ -130,7 +130,7 @@ class SideMenuProvider
 
             add_submenu_page(
                 GETGENIE_TEXTDOMAIN,
-                esc_html__("License | Get Genie", 'getgenie'),
+                esc_html__("License | GetGenie", 'getgenie'),
                 esc_html__("License", 'getgenie'),
                 'publish_posts',
                 $this->menu_slug.'#license'
@@ -138,7 +138,7 @@ class SideMenuProvider
 
             // add_submenu_page(
             //     GETGENIE_TEXTDOMAIN,
-            //     esc_html__("Roadmap | Get Genie", 'getgenie'),
+            //     esc_html__("Roadmap | GetGenie", 'getgenie'),
             //     esc_html__("Roadmap", 'getgenie'),
             //     'publish_posts',
             //     $this->menu_slug.'#roadmap'
@@ -146,7 +146,7 @@ class SideMenuProvider
 
             add_submenu_page(
                 GETGENIE_TEXTDOMAIN,
-                esc_html__("Help | Get Genie", 'getgenie'),
+                esc_html__("Help | GetGenie", 'getgenie'),
                 esc_html__("Help", 'getgenie'),
                 'publish_posts',
                 $this->menu_slug.'#help' 
@@ -166,7 +166,7 @@ class SideMenuProvider
 
 
     /**
-     * set content for Get Genie dashboard
+     * set content for GetGenie dashboard
      */
     public function writeForMePageData()
     {

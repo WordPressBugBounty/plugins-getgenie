@@ -73,7 +73,7 @@ msgid "GetGenie Chat"
 msgstr ""
 
 #: app/Providers/SideMenuProvider.php:53
-msgid "Get Genie | Getting Started"
+msgid "GetGenie | Getting Started"
 msgstr ""
 
 #: app/Providers/SideMenuProvider.php:54
@@ -81,7 +81,7 @@ msgid "Getting Started"
 msgstr ""
 
 #: app/Providers/SideMenuProvider.php:63
-msgid "Keyword Research | Get Genie"
+msgid "Keyword Research | GetGenie"
 msgstr ""
 
 #: app/Providers/SideMenuProvider.php:64
@@ -94,7 +94,7 @@ msgid "Keyword Research"
 msgstr ""
 
 #: app/Providers/SideMenuProvider.php:72
-msgid "Get Genie | AI Writing"
+msgid "GetGenie | AI Writing"
 msgstr ""
 
 #: app/Providers/SideMenuProvider.php:73
@@ -118,7 +118,7 @@ msgid "SEO Insights "
 msgstr ""
 
 #: app/Providers/SideMenuProvider.php:88
-msgid "Role Management | Get Genie"
+msgid "Role Management | GetGenie"
 msgstr ""
 
 #: app/Providers/SideMenuProvider.php:89
@@ -127,11 +127,11 @@ msgstr ""
 
 #: app/Providers/SideMenuProvider.php:95
 #: app/Providers/SideMenuProvider.php:96
-msgid "Get Genie"
+msgid "GetGenie"
 msgstr ""
 
 #: app/Providers/SideMenuProvider.php:122
-msgid "License | Get Genie"
+msgid "License | GetGenie"
 msgstr ""
 
 #: app/Providers/SideMenuProvider.php:123
@@ -139,7 +139,7 @@ msgid "License"
 msgstr ""
 
 #: app/Providers/SideMenuProvider.php:138
-msgid "Help | Get Genie"
+msgid "Help | GetGenie"
 msgstr ""
 
 #: app/Providers/SideMenuProvider.php:139
